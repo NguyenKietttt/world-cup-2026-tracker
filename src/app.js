@@ -1,7 +1,6 @@
 const path = require('path');
 const express = require('express');
 const db = require('./db');
-const sync = require('./sync');
 const { readChampionPredictions } = require('./champion');
 const { readFinalPredictions } = require('./final');
 const changelog = require('./changelog.json');
@@ -1476,11 +1475,6 @@ app.get('/loading', (req, res) => {
 
 app.get('/api/ready', async (_req, res) => {
   res.set('Cache-Control', 'no-store');
-  try {
-    await sync();
-  } catch (err) {
-    console.error('Sync failed in /api/ready:', err);
-  }
   res.json({ ready: true });
 });
 
