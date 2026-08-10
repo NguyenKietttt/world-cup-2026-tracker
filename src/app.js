@@ -1274,6 +1274,10 @@ function renderPage({ matches, syncError, initialMatchId = null }) {
         if (MATCH_DATA[aj].datePart > todayStr) { autoDate = MATCH_DATA[aj].datePart; break; }
       }
     }
+    if (!autoDate && MATCH_DATA.length) {
+      // Tournament over: no today, no upcoming date — fall back to the latest played date.
+      autoDate = MATCH_DATA[MATCH_DATA.length - 1].datePart;
+    }
     if (!activeMatchId && autoDate) showMatchCards(autoDate, 'auto');
 
     // Browsers may restore nested scroll positions after the inline script has
