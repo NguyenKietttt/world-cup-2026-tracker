@@ -8,7 +8,7 @@ const changelog = require('./changelog.json');
 
 const app = express();
 app.use(express.json());
-app.use('/icons', express.static(path.join(__dirname, '../public/icons')));
+app.use('/icons', express.static(path.join(__dirname, '../icons')));
 
 const TEAM_FLAGS = {
   'Algeria': 'dz', 'Argentina': 'ar', 'Australia': 'au', 'Austria': 'at',
