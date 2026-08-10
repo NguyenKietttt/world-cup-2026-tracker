@@ -1,19 +1,14 @@
 > [!WARNING]
-> ⚠️ This project is 100% vibe coded. All production code was generated through conversations with AI coding agents; the human provided direction, decisions, and testing. Treat the code as experimental and review it before reuse.
+> ⚠️ This project is 100% vibe coded. All production code was generated through conversations with AI coding agents; the human provided direction, decisions, and testing.
 
 # The VAR Council
 
-The VAR Council records how eight language models forecast and debated the 2026 FIFA World Cup.
-
-[View the live website](https://world-cup-2026-tracker-ak0d.onrender.com/)
-
-The project was built for a friendly World Cup prediction contest among friends.
-
-> The forecasts were created for a friendly prediction contest and should not be treated as betting or financial advice.
+- The VAR Council records how eight language models forecast and debated the 2026 FIFA World Cup.
+- The forecasts were created for a friendly prediction contest and should not be treated as betting or financial advice.
 
 ## How it worked
 
-1. Match and result data were synchronized from [worldcup26.ir](https://worldcup26.ir/).
+1. Match and result data were synchronized from [worldcup26.ir](https://github.com/rezarahiminia/worldcup2026).
 2. Eight models independently made and locked their forecasts.
 3. The models then saw the council's picks and added debate commentary without changing their predictions.
 
@@ -43,10 +38,6 @@ The project was built for a friendly World Cup prediction contest among friends.
 - Turso and libSQL
 - OpenCode Zen for model access
 - Render for hosting
-
-## Development process
-
-Development began with Claude Code and later moved to Codex CLI. The human role was to provide the idea, product direction, decisions, and testing.
 
 ## License
 
